@@ -1,0 +1,28 @@
+[dependencies]
+anyhow = "1.0.100"
+dotenvy = "0.15.7"
+env_logger = "0.11.8"
+lazy_static = "1.5.0"
+log = "0.4.29"
+proc-macro2 = "1.0.103"
+quote = "1.0.42"
+regex = "1.12.2"
+serde_json = "1.0.145"
+walkdir = "2.5.0"
+
+[dependencies.clap]
+features = ["derive"]
+version = "4.5.53"
+
+[dependencies.serde]
+features = ["derive"]
+version = "1.0.228"
+
+[dependencies.syn]
+features = ["full", "visit", "extra-traits"]
+version = "2.0.111"
+
+[package]
+edition = "2024"
+name = "syrs"
+version = "0.1.0"
